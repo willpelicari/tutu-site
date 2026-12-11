@@ -181,7 +181,7 @@ section { padding: 72px 0; }
 .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
 .plan .amount { margin-top: 10px; font-size: 32px; font-weight: 800; line-height: 1.15; color: var(--text); }
 .plan .amount .per { font-size: 16px; font-weight: 600; color: var(--muted); }
-.plan .amount .usd { display: inline-block; margin-left: 6px; font-size: 13px; font-weight: 600; color: var(--muted); vertical-align: 3px; }
+.plan .amount .usd { display: block; margin-top: 2px; font-size: 15px; font-weight: 700; color: var(--muted); }
 .plan { display: flex; flex-direction: column; position: relative; }
 .plan .cost { margin-top: auto; padding-top: 20px; border-top: 1px solid var(--line); }
 .plan ul { margin-bottom: 24px; }
