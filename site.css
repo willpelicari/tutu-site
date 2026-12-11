@@ -148,7 +148,7 @@ section { padding: 72px 0; }
 .card p { margin-top: 8px; color: var(--muted); }
 .card { display: flex; flex-direction: column; }
 .card .badges { margin-top: auto; padding-top: 16px; display: flex; justify-content: flex-end; gap: 6px; }
-.card .badge { font-size: 12px; font-weight: 800; line-height: 1; padding: 6px 10px; border-radius: 999px; background: var(--surface-2); color: var(--muted); white-space: nowrap; }
+.card .badge { font-size: 13px; font-weight: 800; line-height: 1; padding: 7px 12px; border-radius: 999px; border: 1.5px solid var(--accent); color: var(--accent); white-space: nowrap; }
 .card .badge.plus { background: var(--accent); color: var(--accent-ink); }
 
 /* Max or Mia */
@@ -178,7 +178,10 @@ section { padding: 72px 0; }
 .fine { margin-top: 18px; font-size: 15px; color: var(--muted); }
 
 /* Plans */
-.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; max-width: 860px; }
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.plan .amount { margin-top: 10px; font-size: 32px; font-weight: 800; line-height: 1.15; color: var(--text); }
+.plan .amount .per { font-size: 16px; font-weight: 600; color: var(--muted); }
+.plan .amount .usd { display: inline-block; margin-left: 6px; font-size: 13px; font-weight: 600; color: var(--muted); vertical-align: 3px; }
 .plan { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
 .plan.plus { border: 2px solid var(--accent); }
 .plan .price { margin-top: 6px; color: var(--muted); }
