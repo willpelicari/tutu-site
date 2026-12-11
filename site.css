@@ -146,6 +146,10 @@ section { padding: 72px 0; }
 .card .ico { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; color: #fff; margin-bottom: 14px; }
 .card .ico svg { width: 24px; height: 24px; }
 .card p { margin-top: 8px; color: var(--muted); }
+.card { display: flex; flex-direction: column; }
+.card .badges { margin-top: auto; padding-top: 16px; display: flex; justify-content: flex-end; gap: 6px; }
+.card .badge { font-size: 12px; font-weight: 800; line-height: 1; padding: 6px 10px; border-radius: 999px; background: var(--surface-2); color: var(--muted); white-space: nowrap; }
+.card .badge.plus { background: var(--accent); color: var(--accent-ink); }
 
 /* Max or Mia */
 .mascots { padding-top: 24px; text-align: center; }
