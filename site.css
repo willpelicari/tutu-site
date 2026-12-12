@@ -234,3 +234,26 @@ footer a { color: var(--muted); }
 .doc li + li { margin-top: 8px; }
 .doc .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
 .doc .toc a { text-decoration: none; font-weight: 700; font-size: 15px; background: var(--surface); border: 1px solid var(--line); padding: 6px 12px; border-radius: 999px; }
+
+/* Shared custody page */
+.nav-new { background: rgba(214, 165, 72, 0.18); }
+.hero-photo { align-self: center; padding-bottom: 48px; }
+.hero-photo img { width: 100%; border-radius: 28px; box-shadow: 0 24px 48px -20px rgba(0, 0, 0, 0.5); aspect-ratio: 1; object-fit: cover; }
+.hero-photo + .hero-pad, .hero.photo + .hero-pad { height: 0; }
+.hero.photo .wrap { padding-bottom: 0; }
+@media (max-width: 860px) { .hero-photo { padding-bottom: 32px; } .hero-photo img { aspect-ratio: 4 / 3; } }
+.band { position: relative; border-radius: var(--radius); overflow: hidden; margin: 8px 0 32px; }
+.band img { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; object-position: 50% 40%; }
+@media (max-width: 760px) { .band img { aspect-ratio: 4 / 3; } }
+.rules-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; margin-bottom: 32px; }
+.rules-head .section-head { margin-bottom: 0; }
+.rules-head img { flex: none; width: 220px; height: auto; }
+@media (max-width: 760px) { .rules-head { flex-direction: column; align-items: flex-start; gap: 12px; } .rules-head img { order: -1; width: 160px; } }
+.rules { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; counter-reset: rule; }
+.rules li { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 22px 22px 70px; }
+.rules li::before { counter-increment: rule; content: counter(rule); position: absolute; top: 20px; left: 22px; width: 32px; height: 32px; border-radius: 50%; background: var(--gold); color: #1f1a0e; display: grid; place-items: center; font-weight: 900; }
+.rules h3 { font-size: 18px; }
+.rules p { margin-top: 6px; color: var(--muted); }
+.plan .cost .or { margin-top: 4px; color: var(--muted); font-size: 15px; }
+.plans-note { margin-top: 18px; color: var(--muted); font-size: 15px; }
+.feature .more { margin-top: 20px; }
