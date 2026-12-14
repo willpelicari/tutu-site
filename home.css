@@ -165,3 +165,6 @@
 .home .final h2 { max-width: 16em; margin: 0 auto; }
 .final .pets { display: flex; justify-content: center; align-items: flex-end; gap: 24px; margin-top: 40px; }
 .final .pets img { width: 150px; }
+.tplan .save { margin: 14px 0 4px; background: var(--plus-bg); color: var(--plus-ink); border-radius: 14px; padding: 10px 14px; }
+.tplan .save b { display: inline-block; background: var(--gold); color: #1f1a0e; border-radius: 999px; padding: 2px 12px; font-size: 16px; font-weight: 900; }
+.tplan .save span { display: block; margin-top: 6px; font-size: 14px; font-weight: 700; }
