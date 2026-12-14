@@ -125,7 +125,7 @@
 @media (max-width: 560px) { .surprise { grid-template-columns: 1fr; } }
 
 /* Plans */
-.tplans { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 16px; align-items: start; }
+.tplans { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: stretch; }
 .tplan { background: var(--surface); border-radius: var(--radius); padding: 24px; border: 1px solid var(--line); }
 .tplan.plus { background: linear-gradient(180deg, var(--plus-bg), var(--surface) 55%); border: 2px solid var(--gold); }
 .tplan h3 { font-size: 24px; font-weight: 900; }
