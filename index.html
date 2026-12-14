@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/analytics.js?v=1"></script>
-<title>Tutu · A rotina e a saúde do seu pet em um só lugar</title>
-<meta name="description" content="Registre passeios, refeições, xixi e cocô, remédios, vacinas e peso do seu cão ou gato em segundos. O Tutu funciona sem internet e está em teste fechado no Android e no iPhone.">
+<title>Tutu · Tudo o que o seu pet precisa, num app só</title>
+<meta name="description" content="Mais de 50 recursos para a rotina e a saúde do seu cão ou gato: passeios com GPS, calorias, remédios, vacinas, peso, consultas e guarda compartilhada. Sem anúncios e funciona sem internet.">
 <link rel="canonical" href="https://tutu.wiltonpelicari.com/">
 <link rel="alternate" hreflang="fr-CA" href="https://toutou.wiltonpelicari.com/fr/">
 <link rel="alternate" hreflang="pt-BR" href="https://tutu.wiltonpelicari.com/">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tutu">
 <meta property="og:title" content="Tutu · Cuidado Pet">
-<meta property="og:description" content="Passeios com mapa, refeições e calorias, remédios, vacinas e peso: a rotina do seu pet organizada em um só lugar.">
+<meta property="og:description" content="Mais de 50 recursos para a rotina e a saúde do seu cão ou gato: passeios com GPS, calorias, remédios, vacinas, peso, consultas e guarda compartilhada. Sem anúncios e funciona sem internet.">
 <meta property="og:url" content="https://tutu.wiltonpelicari.com/">
 <meta property="og:image" content="https://tutu.wiltonpelicari.com/img/og.jpg">
 <meta property="og:image:width" content="1024">
@@ -31,9 +31,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap">
 <link rel="stylesheet" href="/site.css?v=7">
+<link rel="stylesheet" href="/home.css?v=1">
+<script src="/home.js?v=1" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tutu.wiltonpelicari.com/#website","name":"Tutu","url":"https://tutu.wiltonpelicari.com/","inLanguage":"pt-BR","publisher":{"@id":"https://tutu.wiltonpelicari.com/#publisher"}},{"@type":"Person","@id":"https://tutu.wiltonpelicari.com/#publisher","name":"Wilton Pelicari","url":"https://www.wiltonpelicari.com/"},{"@type":"MobileApplication","name":"Tutu","alternateName":"Tutu: Cuidado Pet","operatingSystem":"Android, iOS","applicationCategory":"LifestyleApplication","inLanguage":"pt-BR","image":"https://tutu.wiltonpelicari.com/icon.png","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"author":{"@id":"https://tutu.wiltonpelicari.com/#publisher"}}]}</script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="top">
@@ -55,10 +57,11 @@
 <div class="hero">
   <div class="wrap">
     <div>
-      <h1>A rotina e a saúde do seu pet, em um só lugar<span class="smile">.</span></h1>
-      <p class="lead">Passeios com mapa, refeições e calorias, xixi e cocô, remédios, vacinas e peso. Registre tudo com um toque e acompanhe, dia após dia, como está o seu cão ou gato.</p>
+      <p class="count"><b>50+</b> recursos para cães e gatos</p>
+      <h1>Tudo o que o seu pet precisa, <span class="smile">num app só</span>.</h1>
+      <p class="lead">Refeições e calorias, passeios com mapa, remédios, vacinas, peso, consultas e até banho e tosa. Você registra com um toque, e o Tutu cuida de lembrar, somar e avisar.</p>
       <div class="ctas">
-        <a class="btn btn-primary" href="#teste">
+        <a class="btn btn-primary" href="#android">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 2.2a1.5 1.5 0 0 0-.6 1.2v17.2a1.5 1.5 0 0 0 .6 1.2l9.6-9.8-9.6-9.8Zm10.9 8.5 2.9-3L6.3.9l9.2 9.8Zm4.4-2.4-3.4 3.7 3.4 3.7 2.6-1.5a1.5 1.5 0 0 0 0-2.5l-2.6-1.4ZM6.3 23.1l12.1-6.8-2.9-3-9.2 9.8Z"/></svg>
           <span class="two">Participe do teste<small>Android · Google Play</small></span>
         </a>
@@ -67,7 +70,7 @@
           <span class="two">Participe do teste<small>iPhone · TestFlight</small></span>
         </a>
       </div>
-      <p class="note">Grátis, para cães e gatos. Funciona sem internet e sem cadastro.</p>
+      <ul class="chips"><li>Sem anúncios</li><li>Funciona sem internet</li><li>Sem cadastro</li><li>Registro grátis para sempre</li></ul>
     </div>
     <div class="hero-art">
       <div class="phone"><img src="/img/pt/home.webp" alt="Tela inicial do Tutu com as calorias do dia, os minutos de exercício, o remédio já dado e os botões de registro rápido" width="598" height="1300" fetchpriority="high"></div>
@@ -78,23 +81,98 @@
 </div>
 <div class="hero-pad" aria-hidden="true"></div>
 
-<section id="recursos">
+<section id="recursos" style="padding-top:48px">
+  <div class="wrap">
+    <div class="wall-top">
+      <div class="section-head">
+        <p class="eyebrow">Recursos</p>
+        <h2>Pode procurar: está tudo aqui.</h2>
+        <p>Toque num recurso para ver o que ele faz.</p>
+      </div>
+      <div class="tally">
+        <div><b>58</b><span>recursos</span></div>
+        <div class="t-free"><b>41</b><span>grátis</span></div>
+        <div class="t-plus"><b>17</b><span>no Tutu+</span></div>
+      </div>
+    </div>
+    <div class="filters" id="filters" role="toolbar" aria-label="Filtrar recursos" hidden><button type="button" data-cat="all" aria-pressed="true">Todos<span>58</span></button><button type="button" data-cat="rotina" aria-pressed="false">🗓️ Rotina<span>12</span></button><button type="button" data-cat="comida" aria-pressed="false">🍽️ Comida e peso<span>10</span></button><button type="button" data-cat="passeio" aria-pressed="false">🦮 Passeios<span>8</span></button><button type="button" data-cat="saude" aria-pressed="false">🩺 Saúde<span>17</span></button><button type="button" data-cat="familia" aria-pressed="false">👨‍👩‍👧 Família<span>3</span></button><button type="button" data-cat="petshop" aria-pressed="false">🛁 Pet shop<span>2</span></button><button type="button" data-cat="extras" aria-pressed="false">✨ Extras<span>6</span></button></div>
+    <div class="tiles" id="tiles">
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">👆</span><span class="nm">Registro em um toque</span></span><span class="ftag free">Grátis</span><span class="ds">Refeição, água, xixi, cocô, remédio, petisco, sono, brincadeira e caixa de areia, com desfazer logo depois.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">📖</span><span class="nm">Diário do dia</span></span><span class="ftag free">Grátis</span><span class="ds">A linha do tempo de cada dia, com filtros e um calendário para voltar a qualquer data.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">🧩</span><span class="nm">Home do seu jeito</span></span><span class="ftag free">Grátis</span><span class="ds">Cards que você liga, desliga e reordena: calorias, exercício, remédios, vacinas, semana e mais.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">⏰</span><span class="nm">Lembretes</span></span><span class="ftag free">Grátis</span><span class="ds">Para refeições, remédios, passeios e cuidados, na hora que você escolher.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">📱</span><span class="nm">Widgets</span></span><span class="ftag free">Grátis</span><span class="ds">O dia do pet na tela de início, sem abrir o app.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">🎙️</span><span class="nm">Siri e atalhos</span></span><span class="ftag free">Grátis</span><span class="ds">Registre um xixi ou uma refeição só falando, ou pelo botão de Ação.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">🔥</span><span class="nm">Sequência de dias</span></span><span class="ftag free">Grátis</span><span class="ds">Quantos dias seguidos você registrou, para manter o ritmo.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">🔔</span><span class="nm">Caixa de avisos</span></span><span class="ftag free">Grátis</span><span class="ds">Tudo o que o Tutu e a família avisaram, num lugar só.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">🐾</span><span class="nm">Vários pets</span></span><span class="ftag free">Grátis</span><span class="ds">Quantos pets você tiver, com uma Home para todos ou uma para cada.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">📅</span><span class="nm">Resumo da semana</span></span><span class="ftag free">Grátis</span><span class="ds">Como foi a semana em refeições, passeios e banheiro.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">🔮</span><span class="nm">Previsões e padrões</span></span><span class="ftag plus">Tutu+</span><span class="ds">O Tutu aprende a rotina e prevê a próxima refeição, o próximo passeio e o próximo xixi.</span></button>
+      <button class="tile" type="button" data-cat="rotina" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#dff3ef" aria-hidden="true">📈</span><span class="nm">Tendências</span></span><span class="ftag plus">Tutu+</span><span class="ds">O que está mudando no apetite, nos passeios e no peso.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">🍖</span><span class="nm">Anel de calorias</span></span><span class="ftag free">Grátis</span><span class="ds">Quanto o pet já comeu hoje e quanto ainda cabe, somando o gasto dos passeios.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">🥣</span><span class="nm">Porção estimada</span></span><span class="ftag free">Grátis</span><span class="ds">Quantos gramas servir da ração que ele come, a partir da meta do dia.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">📦</span><span class="nm">Catálogo de rações</span></span><span class="ftag free">Grátis</span><span class="ds">Rações e petiscos com as calorias de cada um.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">⚖️</span><span class="nm">Pesagem guiada</span></span><span class="ftag free">Grátis</span><span class="ds">Um passo a passo para pesar no colo ou na balança da clínica.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">🎯</span><span class="nm">Peso ideal estimado</span></span><span class="ftag free">Grátis</span><span class="ds">Pela condição corporal de 1 a 9, com o peso típico da raça para comparar.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">📉</span><span class="nm">Alerta de perda rápida</span></span><span class="ftag free">Grátis</span><span class="ds">Um aviso quando o peso cai rápido demais entre as pesagens.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">💧</span><span class="nm">Água em ml</span></span><span class="ftag free">Grátis</span><span class="ds">Quanto ele bebeu no dia, com alerta quando foge do normal.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">🥗</span><span class="nm">Plano de dieta</span></span><span class="ftag plus">Tutu+</span><span class="ds">Meta de peso com prazo e ritmo seguros, revista a cada pesagem.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">🔄</span><span class="nm">Troca de ração</span></span><span class="ftag plus">Tutu+</span><span class="ds">De 7 a 14 dias, com quanto servir da antiga e da nova a cada dia.</span></button>
+      <button class="tile" type="button" data-cat="comida" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fdecd8" aria-hidden="true">📊</span><span class="nm">Análise das calorias</span></span><span class="ftag plus">Tutu+</span><span class="ds">Como o consumo e o gasto andaram nas últimas semanas.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">🗺️</span><span class="nm">Passeio com GPS</span></span><span class="ftag free">Grátis</span><span class="ds">Trajeto no mapa, tempo, distância e velocidade, com o xixi e o cocô marcados no caminho.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">🏝️</span><span class="nm">Live Activity</span></span><span class="ftag free">Grátis</span><span class="ds">O passeio em andamento na tela bloqueada e na Dynamic Island.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">📸</span><span class="nm">Passeio nos Stories</span></span><span class="ftag free">Grátis</span><span class="ds">Uma imagem do trajeto pronta para postar.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">☀️</span><span class="nm">Aviso de calor</span></span><span class="ftag free">Grátis</span><span class="ds">Quando está quente demais para sair, o Tutu avisa.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">🏃</span><span class="nm">Meta de exercício</span></span><span class="ftag free">Grátis</span><span class="ds">Quantos minutos por dia combinam com a raça, a idade e o peso dele.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">🏆</span><span class="nm">Totais e recordes</span></span><span class="ftag plus">Tutu+</span><span class="ds">Distância da semana, do mês e do ano, e os maiores passeios de todos.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">🌡️</span><span class="nm">Mapa de calor</span></span><span class="ftag plus">Tutu+</span><span class="ds">Os caminhos por onde vocês mais andam, num mapa só.</span></button>
+      <button class="tile" type="button" data-cat="passeio" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e1effa" aria-hidden="true">🚴</span><span class="nm">Strava</span></span><span class="ftag plus">Tutu+</span><span class="ds">Os passeios vão direto para a sua conta do Strava.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">💉</span><span class="nm">Carteira de vacinas</span></span><span class="ftag free">Grátis</span><span class="ds">Doses aplicadas e lembretes das próximas.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🪱</span><span class="nm">Vermífugos e antipulgas</span></span><span class="ftag free">Grátis</span><span class="ds">Com o intervalo de cada produto e o aviso do próximo.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">💊</span><span class="nm">Remédios do dia</span></span><span class="ftag free">Grátis</span><span class="ds">Horários, doses marcadas com um toque e o que falta dar.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">⚠️</span><span class="nm">Avisos de saúde</span></span><span class="ftag free">Grátis</span><span class="ds">Quando algo no registro foge do normal, como dias sem cocô.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🩺</span><span class="nm">Consultas</span></span><span class="ftag free">Grátis</span><span class="ds">Marcadas no calendário, com as perguntas anotadas antes.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🍼</span><span class="nm">Filhote crescendo</span></span><span class="ftag free">Grátis</span><span class="ds">O peso do filhote na curva de crescimento.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🦴</span><span class="nm">Qualidade de vida do idoso</span></span><span class="ftag free">Grátis</span><span class="ds">Uma avaliação em sete critérios, da dor à mobilidade.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🛡️</span><span class="nm">Seguro saúde</span></span><span class="ftag free">Grátis</span><span class="ds">Apólice, franquia, limite anual e cada pedido de reembolso.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">😴</span><span class="nm">Respiração dormindo</span></span><span class="ftag free">Grátis</span><span class="ds">Conte as respirações com o pet dormindo e acompanhe a média.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🐜</span><span class="nm">Coceira de 0 a 10</span></span><span class="ftag free">Grátis</span><span class="ds">Uma nota por dia para ver se a coceira melhora.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🔬</span><span class="nm">Fontes científicas</span></span><span class="ftag free">Grátis</span><span class="ds">De onde vem cada estimativa que o app mostra.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🎧</span><span class="nm">Consulta completa</span></span><span class="ftag plus">Tutu+</span><span class="ds">Resumo antes, gravação transcrita no aparelho durante e lembretes do combinado depois.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">📏</span><span class="nm">Peso de adulto</span></span><span class="ftag plus">Tutu+</span><span class="ds">A estimativa do peso que o filhote vai ter quando crescer.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">🧓</span><span class="nm">Evolução do idoso</span></span><span class="ftag plus">Tutu+</span><span class="ds">Como a qualidade de vida muda de uma avaliação para outra.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">💰</span><span class="nm">Gastos do seguro</span></span><span class="ftag plus">Tutu+</span><span class="ds">Mês a mês, quanto você gastou e quanto voltou.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">📄</span><span class="nm">PDF da carteira</span></span><span class="ftag plus">Tutu+</span><span class="ds">A carteira de vacinas em PDF, para a creche, o hotel ou a viagem.</span></button>
+      <button class="tile" type="button" data-cat="saude" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#fde4e8" aria-hidden="true">📋</span><span class="nm">Relatório para o vet</span></span><span class="ftag plus">Tutu+</span><span class="ds">Um PDF com tudo desde a última consulta.</span></button>
+      <button class="tile" type="button" data-cat="familia" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#ece6fb" aria-hidden="true">👨‍👩‍👧</span><span class="nm">Compartilhar o pet</span></span><span class="ftag plus">Tutu+</span><span class="ds">Quem cuida com você registra no mesmo pet, e quem é convidado não paga.</span></button>
+      <button class="tile" type="button" data-cat="familia" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#ece6fb" aria-hidden="true">🏠</span><span class="nm">Guarda compartilhada</span></span><span class="ftag plus">Tutu+</span><span class="ds">Escala das duas casas, entregas com lista e lembretes para quem está com ele.</span></button>
+      <button class="tile" type="button" data-cat="familia" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#ece6fb" aria-hidden="true">✍️</span><span class="nm">Quem fez o quê</span></span><span class="ftag plus">Tutu+</span><span class="ds">Cada registro mostra quem deu a comida ou fez o passeio.</span></button>
+      <button class="tile" type="button" data-cat="petshop" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e3f6f9" aria-hidden="true">✂️</span><span class="nm">Banho, tosa e unhas</span></span><span class="ftag free">Grátis</span><span class="ds">Os cuidados no calendário, com a frequência sugerida para a raça.</span></button>
+      <button class="tile" type="button" data-cat="petshop" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#e3f6f9" aria-hidden="true">🪥</span><span class="nm">Higiene</span></span><span class="ftag free">Grátis</span><span class="ds">Dentes, ouvidos e pelagem, com lembrete opcional.</span></button>
+      <button class="tile" type="button" data-cat="extras" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#f3eedf" aria-hidden="true">🛂</span><span class="nm">Passaporte e carimbos</span></span><span class="ftag free">Grátis</span><span class="ds">As conquistas do pet viram carimbos no passaporte dele.</span></button>
+      <button class="tile" type="button" data-cat="extras" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#f3eedf" aria-hidden="true">🕊️</span><span class="nm">Memorial</span></span><span class="ftag free">Grátis</span><span class="ds">As lembranças do pet guardadas com carinho.</span></button>
+      <button class="tile" type="button" data-cat="extras" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#f3eedf" aria-hidden="true">✈️</span><span class="nm">Funciona offline</span></span><span class="ftag free">Grátis</span><span class="ds">Tudo fica no celular, sem precisar de internet nem de conta.</span></button>
+      <button class="tile" type="button" data-cat="extras" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#f3eedf" aria-hidden="true">📆</span><span class="nm">Calendário do aparelho</span></span><span class="ftag free">Grátis</span><span class="ds">Consultas e cuidados aparecem na sua agenda.</span></button>
+      <button class="tile" type="button" data-cat="extras" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#f3eedf" aria-hidden="true">💾</span><span class="nm">Backup</span></span><span class="ftag free">Grátis</span><span class="ds">Um arquivo com todos os dados, para guardar onde quiser.</span></button>
+      <button class="tile" type="button" data-cat="extras" aria-expanded="false"><span class="row"><span class="ic" style="--ic:#f3eedf" aria-hidden="true">💻</span><span class="nm">iPad</span></span><span class="ftag free">Grátis</span><span class="ds">Colunas, barra de abas no topo e atalhos de teclado.</span></button>
+    </div>
+    <button class="btn btn-accent wall-more" id="wall-more" type="button">Ver os 58 recursos</button>
+  </div>
+</section>
+
+<section class="showcase" style="padding-top:24px">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">Recursos</p>
-      <h2>Tudo o que importa no dia a dia do seu pet</h2>
-      <p>O Tutu nasceu para responder às perguntas de todo dia: ele já comeu? Já passeou? Tomou o remédio? Está no peso certo?</p>
+      <p class="eyebrow">De perto</p>
+      <h2>Seis motivos para começar hoje</h2>
     </div>
 
     <article class="feature">
       <div class="phone"><img src="/img/pt/diary.webp" alt="O Diário do Tutu com passeios, xixi, cocô, refeição, remédio, água, brincadeira e petisco do dia em ordem" width="598" height="1300" loading="lazy"></div>
       <div class="text">
-        <h3>O dia inteiro numa linha do tempo</h3>
-        <p>Passeios, refeições, água, brincadeiras, petiscos, xixi e cocô são registrados com um toque. O Diário mostra tudo em ordem, e o calendário leva a qualquer dia anterior.</p>
-        <ul>
-          <li>Filtros por comida, banheiro e saúde</li>
-          <li>Consistência do cocô, quantidade da ração e observações</li>
-        </ul>
+        <h3>Ele já comeu? Já passeou? Está tudo no Diário.</h3>
+        <p>Refeição, água, xixi, cocô, remédio e brincadeira entram com um toque, e a família inteira vê o dia do pet na mesma linha do tempo.</p>
+        <ul><li>Widgets, Siri e atalhos para registrar sem abrir o app</li><li>Lembretes na hora certa e uma sequência de dias para manter o ritmo</li></ul>
       </div>
       <img class="pose" src="/img/mia-litter.webp" alt="" width="420" height="289" loading="lazy">
     </article>
@@ -102,211 +180,161 @@
     <article class="feature">
       <div class="phone"><img src="/img/pt/walk.webp" alt="Um passeio em andamento, com o trajeto no mapa, o tempo, a distância e a velocidade média" width="598" height="1300" loading="lazy"></div>
       <div class="text">
-        <h3>Passeios com mapa, tempo e distância</h3>
-        <p>Comece o passeio e o Tutu desenha o trajeto pelo GPS, com a distância percorrida e a velocidade média. O xixi e o cocô feitos no caminho entram no registro na hora.</p>
-        <ul>
-          <li>A localização só é usada durante o passeio que você inicia</li>
-          <li>Os minutos de passeio contam para a meta de exercício</li>
-        </ul>
+        <h3>Passeios com mapa, recordes e mapa de calor</h3>
+        <p>O GPS desenha o trajeto, a Live Activity acompanha na tela bloqueada e, no fim, sai uma imagem pronta para os Stories. Com o Tutu+, você vê os totais da semana, os recordes e os lugares por onde vocês mais andam.</p>
+        <ul><li>Aviso de calor antes de sair com o pet</li><li>Os passeios vão para o Strava, se você quiser</li></ul>
       </div>
       <img class="pose" src="/img/max-playful.webp" alt="" width="400" height="393" loading="lazy">
     </article>
 
     <article class="feature">
-      <div class="phone"><img src="/img/pt/home.webp" alt="Os anéis de calorias e de exercício na tela inicial do Tutu" width="598" height="1300" loading="lazy"></div>
+      <div class="phone"><img src="/img/pt/pt-diet-plan.webp" alt="O plano para o Bento emagrecer de 33,4 para 30 kg, com cerca de 1.293 kcal por dia e a porção de cada refeição" width="598" height="1300" loading="lazy"></div>
       <div class="text">
-        <h3>Quanto comer e quanto se mexer</h3>
-        <p>A partir do peso e da rotina do pet, o Tutu estima a meta diária de calorias e mostra quanto já foi consumido, somando a energia gasta nos passeios. Também indica uma faixa de exercício adequada para ele.</p>
-        <ul>
-          <li>Catálogo de rações com as calorias de cada uma</li>
-          <li>Sequência de dias dentro da meta, para manter o ritmo</li>
-        </ul>
+        <h3>Quanto servir, com a conta feita <span class="plusbadge">Tutu+ no plano</span></h3>
+        <p>O anel de calorias mostra quanto o pet já comeu e quanto gastou nos passeios. Quando o peso pede atenção, o plano de dieta traça uma meta com prazo e ritmo seguros.</p>
+        <ul><li>Catálogo de rações com as calorias de cada uma</li><li>Alerta quando o peso cai rápido demais</li></ul>
       </div>
       <img class="pose" src="/img/mia-hungry.webp" alt="" width="401" height="420" loading="lazy">
     </article>
 
     <article class="feature">
-      <div class="phone"><img src="/img/pt/weight.webp" alt="O gráfico de peso do Tutu, com a condição corporal, o peso ideal estimado e o peso típico da raça" width="598" height="1300" loading="lazy"></div>
+      <ol class="visit"><li><span class="em" aria-hidden="true">📝</span><div><b>Antes</b><span>Um resumo de tudo desde a última consulta</span></div></li><li><span class="em" aria-hidden="true">🎙️</span><div><b>Durante</b><span>A conversa gravada e transcrita no celular</span></div></li><li><span class="em" aria-hidden="true">⏰</span><div><b>Depois</b><span>O que ficou combinado vira lembrete</span></div></li></ol>
       <div class="text">
-        <h3>Peso e condição corporal sob controle</h3>
-        <p>Acompanhe o histórico de peso num gráfico, avalie a condição corporal numa escala de 1 a 9 e veja uma estimativa do peso ideal. Quando for preciso, o Tutu+ traça um plano para o pet emagrecer ou ganhar peso com prazo e ritmo seguros.</p>
-        <p class="more"><a class="btn btn-primary" href="/dieta/">Conheça o plano de dieta</a></p>
+        <h3>Chegue na consulta sabendo o que perguntar <span class="plusbadge">Tutu+</span></h3>
+        <p>Antes, um resumo de tudo desde a última visita. Durante, a conversa gravada e transcrita no próprio celular. Depois, o que ficou combinado vira lembrete.</p>
+        <ul><li>Perguntas anotadas com antecedência, de graça</li><li>A gravação não sai do aparelho</li></ul>
       </div>
-      <img class="pose" src="/img/max-standing.webp" alt="" width="400" height="394" loading="lazy">
-    </article>
-
-    <article class="feature">
-      <div class="phone"><img src="/img/pt/insurance.webp" alt="A tela do seguro saúde no Tutu, com o gráfico de gasto e reembolso mês a mês, a franquia e o limite anual" width="598" height="1300" loading="lazy"></div>
-      <div class="text">
-        <h3>O seguro saúde do pet, organizado</h3>
-        <p>Cadastre a apólice com a franquia, o limite anual e o que está coberto, e registre cada pedido de reembolso com o valor pago e o que voltou. O Tutu+ mostra mês a mês quanto você gastou e quanto foi reembolsado, e avisa antes da renovação e do fim do prazo para pedir o reembolso.</p>
-        <ul>
-          <li>Franquia e limite anual sempre à vista</li>
-          <li>Pedidos pendentes, pagos e negados em ordem</li>
-        </ul>
-      </div>
-      <img class="pose" src="/img/max-sniffing.webp" alt="" width="400" height="399" loading="lazy">
     </article>
 
     <article class="feature">
       <div class="phone"><img src="/img/pt/custody-home.webp" alt="A tela inicial do Tutu com o card da guarda: o pet está com você até amanhã às 18h e a semana aparece nas cores de cada casa" width="598" height="1300" loading="lazy"></div>
       <div class="text">
-        <h3>Guarda compartilhada entre duas casas</h3>
-        <p>Quando o pet vive entre a sua casa e a de outra pessoa, o Tutu+ guarda a escala que vocês combinaram, lembra cada entrega com a lista do que vai junto e manda os lembretes de comida e remédio para quem está com ele. Uma casa assina, e a outra usa tudo sem pagar nada.</p>
+        <h3>Duas casas, um pet e nenhuma confusão <span class="plusbadge">Tutu+</span></h3>
+        <p>A escala que vocês combinaram, a lista do que vai junto em cada entrega e os lembretes indo para quem está com o pet. Uma casa assina e a outra usa tudo sem pagar.</p>
+        <ul><li>Quem é convidado entra de graça</li></ul>
         <p class="more"><a class="btn btn-primary" href="/guarda-compartilhada/">Conheça a guarda compartilhada</a></p>
       </div>
+      <img class="pose" src="/img/max-sniffing.webp" alt="" width="400" height="399" loading="lazy">
     </article>
 
-    <div class="grid" style="margin-top:40px">
-      <div class="card">
-        <div class="ico" style="background:#af52de"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="m8.5 8.5 7 7"/></svg></div>
-        <h3>Remédios e lembretes</h3>
-        <p>Cadastre os horários de cada remédio, receba o aviso na hora certa e marque cada dose com um toque.</p>
-        <p class="badges"><span class="badge">Gratuito</span></p>
+    <article class="feature">
+      <div class="phone"><img src="/img/pt/pt-diet-trends.webp" alt="As tendências do Bento: 8 de 13 semanas na meta e o peso caindo 0,7 kg em 3 meses, em direção ao peso ideal estimado" width="598" height="1300" loading="lazy"></div>
+      <div class="text">
+        <h3>Perceba a mudança antes que ela vire problema <span class="plusbadge">Tutu+</span></h3>
+        <p>As tendências cruzam semanas de registros e mostram o que está mudando no apetite, nos passeios e no peso. O relatório em PDF leva tudo isso para o veterinário.</p>
+        <figure class="chart" role="img" aria-label="Exemplo de gráfico: os minutos de passeio por semana caem enquanto as calorias sobem">
+          <p class="ct">Passeio × calorias, últimas 8 semanas</p>
+          <p class="cs">Exemplo com dados fictícios</p>
+          <svg viewBox="0 0 420 150" aria-hidden="true">
+            <g class="grid" stroke-width="1"><line x1="30" y1="20" x2="410" y2="20"/><line x1="30" y1="60" x2="410" y2="60"/><line x1="30" y1="100" x2="410" y2="100"/><line x1="30" y1="130" x2="410" y2="130"/></g>
+            <g fill="#00776f" opacity=".85"><rect x="40" y="38" width="30" height="92" rx="5"/><rect x="87" y="42" width="30" height="88" rx="5"/><rect x="134" y="36" width="30" height="94" rx="5"/><rect x="181" y="50" width="30" height="80" rx="5"/><rect x="228" y="62" width="30" height="68" rx="5"/><rect x="275" y="70" width="30" height="60" rx="5"/><rect x="322" y="80" width="30" height="50" rx="5"/><rect x="369" y="84" width="30" height="46" rx="5"/></g>
+            <polyline fill="none" stroke="#d6a548" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="55,92 102,90 149,93 196,84 243,74 290,66 337,58 384,50"/>
+            <circle cx="384" cy="50" r="5" fill="#d6a548"/>
+            <g font-size="11" text-anchor="middle"><text x="55" y="146">S1</text><text x="149" y="146">S3</text><text x="243" y="146">S5</text><text x="384" y="146">S8</text></g>
+          </svg>
+          <p class="legend"><span><i style="background:#00776f"></i>Minutos de passeio</span><span><i style="background:#d6a548"></i>Calorias do dia</span></p>
+        </figure>
       </div>
-      <div class="card">
-        <div class="ico" style="background:#30b0c7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></svg></div>
-        <h3>Vacinas e vermífugos</h3>
-        <p>Uma carteirinha digital com as doses já aplicadas e os lembretes das próximas.</p>
-        <p class="badges"><span class="badge">Gratuito</span></p>
-      </div>
-      <div class="card">
-        <div class="ico" style="background:#34c759"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 6 4.8"/></svg></div>
-        <h3>Cuidado em família</h3>
-        <p>Quem cuida do pet com você registra refeições, passeios e remédios no mesmo lugar. <a href="/familia/">Veja como funciona</a>.</p>
-        <p class="badges"><span class="badge plus">Tutu+</span></p>
-      </div>
-      <div class="card">
-        <div class="ico" style="background:#00776f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-        <h3>Seus dados, no seu aparelho</h3>
-        <p>Tudo fica guardado no celular e funciona sem internet. Conta só é preciso para compartilhar.</p>
-        <p class="badges"><span class="badge">Gratuito</span></p>
-      </div>
-      <div class="card">
-        <div class="ico" style="background:#ff9500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v4M8 21h8"/></svg></div>
-        <h3>Pronto para a consulta</h3>
-        <p>Anote as perguntas antes da consulta. Com o Tutu+, vem também um resumo desde a última consulta e a gravação da conversa, transcrita no próprio aparelho.</p>
-        <p class="badges"><span class="badge plus">Tutu+</span></p>
-      </div>
-      <div class="card">
-        <div class="ico" style="background:#5856d6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg></div>
-        <h3>Filhotes crescendo</h3>
-        <p>Acompanhe o peso do filhote na curva de crescimento, e o Tutu+ estima o peso que ele vai ter quando adulto.</p>
-        <p class="badges"><span class="badge plus">Tutu+</span></p>
-      </div>
-      <div class="card">
-        <div class="ico" style="background:#ff2d55"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 12 5.5 5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></div>
-        <h3>Qualidade de vida do idoso</h3>
-        <p>Uma avaliação periódica em sete critérios, da dor à mobilidade, para conversar com o veterinário. O Tutu+ mostra como ela evolui com o tempo.</p>
-        <p class="badges"><span class="badge plus">Tutu+</span></p>
-      </div>
-      <div class="card">
-        <div class="ico" style="background:#a2845e"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></div>
-        <h3>Troca de ração sem susto</h3>
-        <p>Com o Tutu+, uma transição de 7 a 14 dias mostra quanto servir da ração antiga e da nova em cada dia, com um lembrete pela manhã.</p>
-        <p class="badges"><span class="badge plus">Tutu+</span></p>
-      </div>
-    </div>
+    </article>
   </div>
 </section>
 
-<section id="mascotes" class="mascots">
+<section class="day">
   <div class="wrap">
-    <picture>
-      <source srcset="/img/logo-max-mia-dark.png" media="(prefers-color-scheme: dark)">
-      <img src="/img/logo-max-mia.png" alt="O logotipo do Tutu entre o Max, um maltês, e a Mia, uma gata tigrada" width="1112" height="360" loading="lazy">
-    </picture>
-    <p class="eyebrow">Mascotes</p>
-    <h2>Max ou Mia: quem vai te acompanhar?</h2>
-    <p>Escolha o seu mascote na primeira tela e troque quando quiser nos Ajustes. O escolhido aparece em todo o app, nas dicas, nas comemorações e na tela de carregamento, e até o ícone do Tutu na tela de início muda junto.</p>
-  </div>
-</section>
-
-<section id="teste" class="test">
-  <div class="wrap">
-    <div class="test-head">
     <div class="section-head">
-      <p class="eyebrow">Teste fechado</p>
-      <h2>Ajude a construir o Tutu</h2>
-      <p>O Tutu está em teste fechado no Android e no iPhone, no Brasil e no Canadá. Participe, use o app na rotina do seu pet e conte o que achou: cada sugestão ajuda a deixá-lo pronto para o lançamento.</p>
+      <p class="eyebrow">Um dia com o Tutu</p>
+      <h2>Da primeira ração ao último xixi</h2>
+      <p>É assim que o app aparece na rotina, sem você precisar lembrar de nada.</p>
     </div>
-      <img class="pose" src="/img/max-builder.webp" alt="" width="400" height="470" loading="lazy">
-    </div>
-    <ol class="steps">
-      <li>
-        <h3>Entre no grupo de testadores</h3>
-        <p>Abra o grupo do Google e toque em <strong>Participar do grupo</strong>. É por ele que a Google Play libera o teste.</p>
-        <a class="btn btn-accent" href="https://groups.google.com/g/toutou-testers" target="_blank" rel="noopener">Entrar no grupo</a>
-      </li>
-      <li>
-        <h3>Aceite o convite do teste</h3>
-        <p>Com a mesma conta Google, abra a página do teste e toque em <strong>Tornar-se testador</strong>.</p>
-        <a class="btn btn-accent" href="https://play.google.com/apps/testing/com.wiltonpelicari.petdia" target="_blank" rel="noopener">Quero testar</a>
-      </li>
-      <li>
-        <h3>Instale pela Google Play</h3>
-        <p>Pronto! Baixe o Tutu na Google Play, como qualquer outro app. <strong>Depois de aceitar o convite, a liberação pode levar até 10 minutos:</strong> se o app ainda não aparecer, espere um pouco e tente de novo.</p>
-        <a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.wiltonpelicari.petdia" target="_blank" rel="noopener">Baixar na Google Play</a>
-      </li>
+    <ol class="timeline">
+      <li class="moment"><span class="hr">7h10</span><div class="card"><b>Café da manhã</b><p>Você toca em Refeição, e o anel de calorias já mostra quanto falta no dia.</p><p class="used">Registro · Calorias</p></div></li>
+      <li class="moment"><span class="hr">8h</span><div class="card"><b>Hora do remédio</b><p>Chega o aviso, você marca a dose ali mesmo e quem divide o pet com você fica sabendo.</p><p class="used">Lembretes · Família</p></div></li>
+      <li class="moment"><span class="hr">12h30</span><div class="card"><b>Quem está em casa?</b><p>O widget mostra se o pet já comeu e passeou, sem abrir o app.</p><p class="used">Widgets</p></div></li>
+      <li class="moment"><span class="hr">17h40</span><div class="card"><b>Passeio da tarde</b><p>O aviso de calor sugere esperar o sol baixar, e depois o trajeto aparece na tela bloqueada.</p><p class="used">Calor · Live Activity</p></div></li>
+      <li class="moment"><span class="hr">19h</span><div class="card"><b>Dia de tosa</b><p>O banho fica no calendário, com a sugestão de frequência para a raça.</p><p class="used">Pet shop</p></div></li>
+      <li class="moment"><span class="hr">22h15</span><div class="card"><b>Fim do dia</b><p>O Diário fecha o dia, a sequência sobe mais um e o resumo da semana está pronto.</p><p class="used">Diário · Semana</p></div></li>
     </ol>
-    <p class="fine">Use a mesma conta Google nos três passos.</p>
+  </div>
+</section>
 
-    <div class="ios-box" id="iphone">
-      <p><strong>Tem iPhone?</strong> Abra o convite no próprio iPhone e instale o TestFlight, app gratuito da Apple para testes. Depois, toque em <strong>Aceitar</strong> e em <strong>Instalar</strong>. As atualizações do teste chegam automaticamente.</p>
-      <a class="btn btn-accent" href="https://testflight.apple.com/join/RNKfaJAH" target="_blank" rel="noopener">Testar no iPhone</a>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">E mais</p>
+      <h2>Coisas que você não esperava de um app de pet</h2>
+    </div>
+    <div class="surprise">
+      <div class="sp"><div class="em" aria-hidden="true">🛂</div><h3>Passaporte com carimbos</h3><p>Cada conquista do pet vira um carimbo no passaporte dele.</p></div>
+      <div class="sp"><div class="em" aria-hidden="true">📸</div><h3>Passeio nos Stories</h3><p>O mapa do passeio sai pronto para postar, com a distância e o tempo.</p></div>
+      <div class="sp"><div class="em" aria-hidden="true">🌡️</div><h3>Aviso de calor</h3><p>Quando o asfalto está quente demais, o Tutu avisa antes de você sair.</p></div>
+      <div class="sp"><div class="em" aria-hidden="true">⚖️</div><h3>Alerta de perda rápida</h3><p>Se o peso cai rápido demais entre as pesagens, você fica sabendo.</p></div>
+      <div class="sp"><div class="em" aria-hidden="true">🎙️</div><h3>Sem abrir o app</h3><p>Pela Siri, pelo botão de Ação ou pelo widget, o xixi fica registrado num segundo.</p></div>
+      <div class="sp"><div class="em" aria-hidden="true">🕊️</div><h3>Memorial</h3><p>Quando chegar a hora, as lembranças do pet ficam guardadas com carinho.</p></div>
     </div>
   </div>
 </section>
 
-<section id="planos">
+<section id="planos" style="padding-top:24px">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Planos</p>
-      <h2>Cuidar do pet é grátis, e o Tutu+ traz a família junto</h2>
-      <p>Tudo o que você precisa para registrar e cuidar do seu pet no próprio celular é grátis e não tem anúncios. O Tutu+ coloca todo mundo que cuida dele no mesmo diário e usa o que vocês registram para montar um plano de dieta, preparar a consulta e acompanhar o pet enquanto ele cresce ou envelhece.</p>
+      <h2>A maior parte é grátis, e continua grátis.</h2>
+      <p>O Tutu+ é para quem divide o pet com a família ou quer ir mais fundo nos dados.</p>
     </div>
-    <div class="plans">
-      <div class="plan">
+    <div class="tplans">
+      <div class="tplan">
         <h3>Grátis</h3>
-        <ul>
-          <li>Todos os registros, lembretes e metas de calorias</li>
-          <li>Passeios com mapa, peso, vacinas e remédios</li>
-          <li>Avisos de saúde, como o de perda rápida de peso</li>
-          <li>Seguro saúde com a apólice, as coberturas e os reembolsos</li>
-          <li>Consultas com perguntas e anotações, curva de crescimento e avaliações de qualidade de vida</li>
-          <li>Funciona sem conta e sem internet</li>
-          <li>Sem anúncios</li>
-        </ul>
-        <div class="cost">
-          <p class="amount">R$ 0</p>
-          <p class="price">Para sempre</p>
-        </div>
+        <p class="price"><b>R$ 0</b> para sempre, sem anúncios</p>
+        <ul><li>Registro em um toque</li><li>Diário do dia</li><li>Lembretes</li><li>Widgets</li><li>Anel de calorias</li><li>Porção estimada</li><li>Peso ideal estimado</li><li>Passeio com GPS</li><li>Aviso de calor</li><li>Carteira de vacinas</li><li>Remédios do dia</li><li>Consultas</li><li>Seguro saúde</li><li>Banho, tosa e unhas</li><li>Passaporte e carimbos</li><li>Vários pets</li><li><a href="#recursos">e mais 25</a></li></ul>
       </div>
-      <div class="plan plus">
-        <span class="best">Para a família</span>
+      <div class="tplan plus">
         <h3>Tutu+</h3>
-        <ul>
-          <li>O pet compartilhado com quem cuida dele, no iPhone e no Android, com tudo sincronizado</li>
-          <li>A <a href="/guarda-compartilhada/">guarda compartilhada</a> entre duas casas, com a escala, a entrega e os lembretes na casa certa</li>
-          <li>Um plano de dieta com meta de peso, a porção certa de cada dia e ajustes a cada pesagem</li>
-          <li>Tendências de 3, 6 e 12 meses e previsões a partir do que vocês registram</li>
-          <li>Um relatório em PDF com peso, alimentação, vacinas e remédios para levar à consulta</li>
-          <li>Para a consulta: um resumo desde a última e a gravação transcrita no próprio aparelho</li>
-          <li>A troca de ração dia a dia, o peso adulto estimado do filhote e a evolução da qualidade de vida do idoso</li>
-          <li>Os passeios enviados ao Strava, os avisos do seguro e o gráfico de gasto e reembolso</li>
-          <li>Só quem convida paga: os outros guardiões do pet usam o Tutu+ nele sem pagar nada</li>
-        </ul>
-        <div class="cost">
-          <p class="amount">R$ 59,90<span class="per">/ano</span></p>
-          <p class="or">ou R$ 12,90/mês</p>
-          <p class="price">Os primeiros 7 dias são grátis e não pedem cartão.</p>
-        </div>
+        <p class="price"><b>R$ 59,90</b> por ano ou R$ 12,90 por mês</p>
+        <p class="price">7 dias grátis, sem cartão</p>
+        <ul><li>Compartilhar o pet</li><li>Guarda compartilhada</li><li>Plano de dieta</li><li>Tendências</li><li>Previsões e padrões</li><li>Consulta completa</li><li>Totais e recordes</li><li>Mapa de calor</li><li>Relatório para o vet</li><li>Strava</li><li>Tudo do grátis</li></ul>
       </div>
     </div>
+    <div class="promises"><div><b>Seus registros nunca ficam trancados</b>Se parar de assinar, tudo o que você registrou continua lá.</div><div><b>Um assina e o pet herda</b>Todos que cuidam do pet usam o Tutu+ nele.</div><div><b>Sem pop-up de compra</b>Você vê o Tutu+ quando ele faz sentido, e pode esconder as ofertas.</div></div>
   </div>
 </section>
 
-<section id="duvidas" style="padding-top:0">
+<section style="padding-top:24px">
+  <div class="wrap">
+    <div class="trust"><div><b>No seu aparelho</b><p>Tudo fica no celular e funciona sem internet.</p></div><div><b>Sem anúncios</b><p>Nem no grátis, nem no Tutu+.</p></div><div><b>Com fontes</b><p>As estimativas mostram de onde vêm, e o veterinário tem a palavra final.</p></div></div>
+  </div>
+</section>
+
+<section id="teste" style="padding-top:0">
+  <div class="wrap">
+    <div class="testbox">
+      <div><h3>O Tutu está em teste fechado</h3><p>Entre pelo Android ou pelo iPhone, use na rotina do seu pet e conte o que achou.</p></div>
+      <div class="ctas"><a class="btn btn-accent" href="#android">Testar no Android</a><a class="btn btn-accent" href="https://testflight.apple.com/join/RNKfaJAH" target="_blank" rel="noopener">Testar no iPhone</a></div>
+    </div>
+    <details class="android-steps" id="android">
+      <summary>Passo a passo no Android</summary>
+      <ol class="steps">
+        <li>
+          <h3>Entre no grupo de testadores</h3>
+          <p>Abra o grupo do Google e toque em <strong>Participar do grupo</strong>. É por ele que a Google Play libera o teste.</p>
+          <a class="btn btn-accent" href="https://groups.google.com/g/toutou-testers" target="_blank" rel="noopener">Entrar no grupo</a>
+        </li>
+        <li>
+          <h3>Aceite o convite do teste</h3>
+          <p>Com a mesma conta Google, abra a página do teste e toque em <strong>Tornar-se testador</strong>.</p>
+          <a class="btn btn-accent" href="https://play.google.com/apps/testing/com.wiltonpelicari.petdia" target="_blank" rel="noopener">Quero testar</a>
+        </li>
+        <li>
+          <h3>Instale pela Google Play</h3>
+          <p>Pronto! Baixe o Tutu na Google Play, como qualquer outro app. <strong>Depois de aceitar o convite, a liberação pode levar até 10 minutos:</strong> se o app ainda não aparecer, espere um pouco e tente de novo.</p>
+          <a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.wiltonpelicari.petdia" target="_blank" rel="noopener">Baixar na Google Play</a>
+        </li>
+      </ol>
+      <p class="fine"><strong>Tem iPhone?</strong> Abra o convite no próprio iPhone e instale o TestFlight, app gratuito da Apple para testes. Depois, toque em <strong>Aceitar</strong> e em <strong>Instalar</strong>. As atualizações do teste chegam automaticamente.</p>
+    </details>
+  </div>
+</section>
+
+<section id="duvidas">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Dúvidas</p>
@@ -315,7 +343,7 @@
     <div class="faq">
       <details>
         <summary>O Tutu serve para gatos também?</summary>
-        <p>Sim. Ele foi pensado para cães e gatos, e as metas de calorias e de peso levam em conta a espécie, a raça, a idade e o porte de cada pet. E quem tem gato pode escolher a Mia como mascote.</p>
+        <p>Sim. Ele foi pensado para cães e gatos, e as metas de calorias e de peso levam em conta a espécie, a raça, a idade e o porte de cada pet.</p>
       </details>
       <details>
         <summary>Preciso criar uma conta?</summary>
@@ -334,10 +362,6 @@
         <p>Sim, em teste. Abra o <a href="https://testflight.apple.com/join/RNKfaJAH" target="_blank" rel="noopener">convite do TestFlight</a> no iPhone e siga as instruções. O lançamento na App Store vem depois do teste.</p>
       </details>
       <details>
-        <summary>Em quais idiomas e unidades o app funciona?</summary>
-        <p>Em português, francês e inglês, com peso em quilos ou em libras. O Tutu está disponível no Brasil e no Canadá.</p>
-      </details>
-      <details>
         <summary>O que acontece se eu cancelar o Tutu+?</summary>
         <p>Você não perde nada do que registrou. O pet para de sincronizar com a família e cada um fica com a sua cópia, enquanto o plano de dieta fica pausado com todo o histórico e as análises voltam a pedir o Tutu+. Dá para cancelar quando quiser nos ajustes de assinaturas da App Store ou da Google Play, e o Tutu+ continua ativo até o fim do período já pago.</p>
       </details>
@@ -346,11 +370,9 @@
         <p>Eles ficam no seu aparelho e não são vendidos. Os detalhes estão na <a href="/privacy/">política de privacidade</a>.</p>
       </details>
     </div>
-
     <div class="vet" style="margin-top:40px">
       <div class="vet-pets">
-        <img src="/img/max-peaceful.webp" alt="" width="420" height="234" loading="lazy">
-        <img src="/img/mia-peaceful.webp" alt="" width="420" height="266" loading="lazy">
+        <img src="/img/max-standing.webp" alt="" width="400" height="394" loading="lazy">
       </div>
       <p><strong>O Tutu não substitui o veterinário.</strong> Metas de calorias, de exercício e de peso são estimativas para ajudar no dia a dia. Leve o seu pet a consultas regulares e siga sempre a orientação do veterinário.</p>
     </div>
@@ -359,12 +381,12 @@
 
 <section class="final">
   <div class="wrap">
-    <h2>O Max e a Mia já estão organizados. E o seu pet?</h2>
-    <p>Entre no teste fechado e seja um dos primeiros a usar o Tutu.</p>
+    <h2>O seu pet merece um app à altura.</h2>
+    <p>Comece grátis, sem cadastro, e registre o primeiro passeio ainda hoje.</p>
     <div class="ctas">
-      <a class="btn btn-primary" href="#teste">Participar do teste no Android</a>
-      <a class="btn btn-ghost" href="https://testflight.apple.com/join/RNKfaJAH" target="_blank" rel="noopener">Participar do teste no iPhone</a>
+      <a class="btn btn-primary" href="#teste">Quero testar</a>
     </div>
+    <div class="pets"><img src="/img/max-peaceful.webp" alt="" width="420" height="234" loading="lazy"><img src="/img/mia-peaceful.webp" alt="" width="420" height="266" loading="lazy"></div>
   </div>
 </section>
 </main>
